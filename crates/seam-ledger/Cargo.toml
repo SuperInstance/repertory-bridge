@@ -1,0 +1,18 @@
+[package]
+name = "seam-ledger"
+description = "The L2 constitutive bridge's seam ledger: Hodge decomposition per scene, leak localisation to a seam, and judgment keys where two judges disagree without corrupting the record."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+documentation = "https://docs.rs/seam-ledger"
+readme = "README.md"
+keywords = ["hodge", "decomposition", "topology", "ledger", "audit"]
+categories = ["mathematics", "science"]
+
+[dependencies]
+
+[dev-dependencies]
+entropy-conservation-rs = "0.1.0"
