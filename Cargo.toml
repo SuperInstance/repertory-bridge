@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/scene-thermo",
+    "crates/seam-ledger",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+license = "MIT"
+repository = "https://github.com/SuperInstance/repertory-bridge"
+authors = ["SuperInstance"]

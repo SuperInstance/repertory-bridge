@@ -1,0 +1,29 @@
+{
+  "name": "whisper_leak",
+  "note": "director -> surgeon and director -> auditor are balanced; the surgeon's whisper crossed into the auditor's context without the auditor's side being debited, so one seam carries 0.75 of unaccounted entropy",
+  "roles": [
+    "director",
+    "rust-surgeon",
+    "security-auditor"
+  ],
+  "flows": [
+    {
+      "sender": "director",
+      "receiver": "rust-surgeon",
+      "sent": 2,
+      "received": 2
+    },
+    {
+      "sender": "director",
+      "receiver": "security-auditor",
+      "sent": 1.5,
+      "received": 1.5
+    },
+    {
+      "sender": "rust-surgeon",
+      "receiver": "security-auditor",
+      "sent": 0.75,
+      "received": 0
+    }
+  ]
+}

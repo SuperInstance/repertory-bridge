@@ -1,0 +1,9 @@
+{
+  "fixture": "whisper_leak.fx",
+  "sha256": "e9255217ecfdb40678e89c2c42f2f4cb9997fb8141283cd42e5e31d5fbc4245c",
+  "bytes": 839,
+  "sealed_mtime_epoch": 1798803853,
+  "generator": "tools/oracle_hodge.py gen",
+  "oracle": "tools/oracle_hodge.py check crates/seam-ledger/tests/fixtures/whisper_leak.fx",
+  "note": "The sha256 and the byte length are the durable seal and are verified on every test run. The mtime is recorded for the jev-garden doctrine, but git does not carry mtimes, so it is only asserted when REPERTORY_STRICT_SEAL=1 is set in the environment."
+}
